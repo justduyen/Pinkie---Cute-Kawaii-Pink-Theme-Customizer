@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pinkie - Cute Kawaii Pink Theme Customizer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #d44b8b;
+      --accent-hover: #b73e78;
+      --bg: #fff5f8;
+      --card-bg: #ffffff;
+      --border: #ffc5d9;
+      --text: #4a3e47;
+      --text-sec: #8a7c87;
+    }
+
+    body {
+      width: 330px;
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 14px;
+      box-sizing: border-box;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-container {
+      position: relative;
+    }
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      box-shadow: 0 4px 10px rgba(212, 75, 139, 0.15);
+      display: block;
+    }
+    .sparkle {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      font-size: 12px;
+      animation: bounce 1.5s infinite alternate;
+    }
+    @keyframes bounce {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-4px); }
+    }
+    .title-area h3 {
+      margin: 0;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    .title-area p {
+      margin: 2px 0 0 0;
+      font-size: 9px;
+      color: var(--text-sec);
+      font-weight: 600;
+    }
+
+    /* Language dropdown */
+    .lang-dropdown {
+      padding: 4px 8px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--accent);
+      background-color: white;
+      outline: none;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(212, 75, 139, 0.05);
+    }
+
+    .divider {
+      height: 2px;
+      background-color: #ffeff6;
+      border-radius: 99px;
+      margin: 10px 0;
+    }
+
+    /* Tabs Nav */
+    .tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .tab-btn {
+      flex: 1;
+      background-color: white;
+      border: 1px solid var(--border);
+      color: var(--text-sec);
+      border-radius: 8px;
+      padding: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .tab-btn.active {
+      background-color: var(--accent);
+      color: white;
+      border-color: var(--accent);
+      box-shadow: 0 3px 6px rgba(212, 75, 139, 0.2);
+    }
+
+    /* Views */
+    .view-pane {
+      display: none;
+    }
+    .view-pane.active {
+      display: block;
+    }
+
+    /* Cards */
+    .card {
+      background-color: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 0 4px 12px rgba(212, 75, 139, 0.04);
+      margin-bottom: 12px;
+    }
+    .card-title {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: block;
+    }
+
+    /* Toggles Grid */
+    .toggle-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .label-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Sliding Switch */
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 36px;
+      height: 20px;
+    }
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #e0d5db;
+      transition: .3s;
+      border-radius: 20px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .3s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background-color: var(--accent);
+    }
+    input:checked + .slider:before {
+      transform: translateX(16px);
+    }
+
+    /* Sliders */
+    .slider-group {
+      margin-bottom: 12px;
+    }
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .slider-val {
+      color: var(--accent);
+    }
+    .range-input {
+      width: 100%;
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 3px;
+      background: #e0d5db;
+      outline: none;
+      margin: 4px 0;
+    }
+    .range-input::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--accent);
+      cursor: pointer;
+      border: 2px solid white;
+      box-shadow: 0 2px 6px rgba(212, 75, 139, 0.3);
+      transition: transform 0.1s;
+    }
+    .range-input::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    /* Custom CSS Editor styling */
+    .editor-label {
+      font-size: 11px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .editor-select {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: white;
+      color: var(--text);
+      font-weight: bold;
+      outline: none;
+      font-size: 11px;
+      margin-bottom: 10px;
+    }
+    .editor-textarea {
+      width: 100%;
+      height: 110px;
+      padding: 8px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 11px;
+      background-color: #fffbfe;
+      color: #3b2d37;
+      resize: none;
+      box-sizing: border-box;
+      outline: none;
+      line-height: 1.4;
+      font-weight: bold;
+    }
+    .editor-textarea:focus {
+      border-color: var(--accent);
+      background-color: white;
+    }
+    .save-btn {
+      width: 100%;
+      background-color: var(--accent);
+      border: none;
+      color: white;
+      font-weight: 800;
+      padding: 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 12px;
+      margin-top: 8px;
+      box-shadow: 0 3px 8px rgba(212, 75, 139, 0.2);
+      transition: all 0.2s;
+    }
+    .save-btn:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .footer {
+      font-size: 8.5px;
+      color: var(--text-sec);
+      text-align: center;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-left">
+      <div class="logo-container">
+        <img src="icon.png" class="logo" alt="Pinkie Styler Logo" />
+        <span class="sparkle">🎨</span>
+      </div>
+      <div class="title-area">
+        <h3>Pinkie Extension</h3>
+        <p>Version 1.1.0 • By JustDuyen</p>
+      </div>
+    </div>
+    <select id="lang-select" class="lang-dropdown">
+      <option value="vi">🇻🇳 VI</option>
+      <option value="en">🇬🇧 EN</option>
+    </select>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="btn-tab-themes" data-target="pane-themes">🌸 Pinkie Themes</button>
+    <button class="tab-btn" id="btn-tab-editor" data-target="pane-editor">📝 Custom CSS</button>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Themes Switcher & Sliders -->
+  <div class="view-pane active" id="pane-themes">
+    <div class="card">
+      <span class="card-title" id="lbl-toggles-title">🎯 Bật/Tắt giao diện trang web:</span>
+      <div class="toggle-list">
+        <div class="row">
+          <span class="label-row">🌸 Facebook Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-fb" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="row">
+          <span class="label-row">📺 YouTube Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-yt" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="row">
+          <span class="label-row">🎵 TikTok Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-tt" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="row">
+          <span class="label-row">🤖 Reddit Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-rd" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="row">
+          <span class="label-row">📸 Instagram Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-ig" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="row">
+          <span class="label-row">🐦 Twitter / X Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-tw" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="row">
+          <span class="label-row">💻 GitHub Theme</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle-gh" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="card-title" id="lbl-sliders-title">🎨 Tùy chỉnh màu sắc & bo góc:</span>
+      <div class="slider-group">
+        <div class="slider-header">
+          <span id="lbl-hue-slider">🌸 Pink Accent Hue (Tông màu)</span>
+          <span class="slider-val" id="hue-val">335°</span>
+        </div>
+        <input type="range" class="range-input" id="slider-hue" min="0" max="360" value="335">
+      </div>
+      
+      <div class="slider-group" style="margin-bottom: 0;">
+        <div class="slider-header">
+          <span id="lbl-radius-slider">🌀 Corner Rounding (Độ bo góc)</span>
+          <span class="slider-val" id="radius-val">12px</span>
+        </div>
+        <input type="range" class="range-input" id="slider-radius" min="0" max="24" value="12">
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom CSS Editor like Stylus -->
+  <div class="view-pane" id="pane-editor">
+    <div class="card" style="margin-bottom: 0;">
+      <span class="editor-label" id="lbl-target-site">🎯 Áp dụng cho trang web (Target Website):</span>
+      <select class="editor-select" id="editor-site-select">
+        <option value="fb">Facebook 🌸</option>
+        <option value="yt">YouTube 📺</option>
+        <option value="tt">TikTok 🎵</option>
+        <option value="rd">Reddit 🤖</option>
+        <option value="ig">Instagram 📸</option>
+        <option value="tw">Twitter / X 🐦</option>
+        <option value="gh">GitHub 💻</option>
+      </select>
+
+      <span class="editor-label" id="lbl-custom-css">✍️ Viết CSS của bạn tại đây (Your Custom CSS):</span>
+      <textarea class="editor-textarea" id="editor-css-input" placeholder="/* Example: */&#10;body {&#10;  font-size: 14px !important;&#10;}"></textarea>
+      
+      <button class="save-btn" id="btn-save-css">Lưu CSS & Áp Dụng 📌</button>
+    </div>
+  </div>
+
+  <div class="footer" id="lbl-footer-text">Made with coding love for the sweetest girls & boys 💕</div>
+  <script src="popup.js"></script>
+</body>
+</html>
