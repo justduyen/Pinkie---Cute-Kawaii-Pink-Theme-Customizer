@@ -1,5 +1,7 @@
 # 🌸 Pinkie - Cute Kawaii Pink Theme Customizer 🌸
 
+![Pinkie Extension Banner](cover.png)
+
 > **A gorgeous, ultra-premium, and smart web style customizer extension designed to make your web look peak kawaii! (´｡• ᵕ •｡`) ♡** Tailor your daily web platforms with beautiful pink pastel layouts, live custom sliders, and a full custom CSS editor.
 
 ---
