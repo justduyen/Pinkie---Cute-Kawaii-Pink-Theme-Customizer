@@ -1,89 +1,69 @@
-# 🌸 Pinkie - Cute Kawaii Pink Theme Customizer 🌸
+<!-- SEO Metadata -->
+<meta name="description" content="Pinkie Extension Styler — Aesthetic pink pastel themes, kawaii web customizers & custom CSS editor for Facebook, YouTube, GitHub, TikTok, Reddit, Instagram, Twitter / X.">
+<meta name="keywords" content="pinkie styler, kawaii web theme, cute custom css, pink facebook theme, pink youtube theme, pink github theme, aesthetic browser customizer, stylus alternative cute, chrome extension, cmduyeen">
+<meta name="author" content="cmduyeen">
+<meta property="og:title" content="Pinkie Extension Styler — Kawaii Web Customizer & Custom CSS">
+<meta property="og:description" content="Aesthetic pink pastel customizer for Facebook, YouTube, GitHub, TikTok, and Reddit. Live hue & corner sliders with built-in custom CSS editor.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/cmduyeen/pinkie-extension-styler">
+<meta property="og:image" content="logo.svg">
+<meta name="twitter:card" content="summary_large_image">
 
-![Pinkie Extension Banner](cover.png)
+<p align="center">
+  <img src="logo.svg" alt="Pinkie Extension Styler - Kawaii Web Theme Customizer" width="130" />
+</p>
 
-> **A gorgeous, ultra-premium, and smart web style customizer extension designed to make your web look peak kawaii! (´｡• ᵕ •｡`) ♡** Tailor your daily web platforms with beautiful pink pastel layouts, live custom sliders, and a full custom CSS editor.
+<h1 align="center">🌸 Pinkie Extension Styler</h1>
 
----
+<p align="center">
+  <b>Aesthetic pink pastel themes, kawaii web customizers & custom CSS editor for Facebook, YouTube, GitHub, and more.</b>
+</p>
 
-## 🌟 What is "Pinkie"?
-**Pinkie** is more than just a color; it's a sweet promise of ultimate cuteness! 
-* **Pink**: The soft, dreamy, and aesthetic pastel pink wash.
-* **-ie (이)**: Inspired by the adorable Korean end-suffix used to express absolute cuteness (*aegyo*) and warmth.
-* **Pinkie (🤙)**: Like a cute pinky promise, guaranteeing your web experience stays sweet, clean, and beautifully personalized.
-
-It replaces the heavy grey, blue, and standard dark themes of your favorite websites (Facebook, YouTube, TikTok, Reddit, Instagram, Twitter/X, and GitHub) with highly aesthetic, glassmorphic pink pastel themes. It allows you to toggle custom stylesheets, control visual elements on the fly with hardware-accelerated sliders, and write your own custom CSS targeting specific domains, similar to the functionality of the "Stylus" extension.
-
----
-
-## ✨ Features Highlight
-
-| Section | Core Capabilities |
-| :--- | :--- |
-| **🌸 Facebook Preset** | Injects a beautiful soft pink wash background, overlays soft-pink highlights, curves cards (`16px`), and automatically hides sponsored ads. |
-| **📺 YouTube Preset** | Converts the progress scrubber bar and active controls into a sweet cherry-blossom pink gradient, curves video thumbnails (`12px`), and recolors backgrounds. |
-| **🎨 Pink Accent Hue** | A real-time hue color slider (`0° - 360°`) to shift your pink theme from warm rose gold to soft baby pink or vibrant neon magenta! |
-| **🌀 Corner Rounding** | A dynamic slider to adjust border-radius (`0px - 24px`) across all styled cards, panels, and players. |
-| **📝 Custom CSS Editor** | An advanced Stylus-mode workspace where you can input custom styling rules to target specific pages with real-time injection. |
-| **⚡ Zero FOUC Injection** | Styles are injected instantly at `document_start` to eliminate any flash-of-unstyled-content, keeping your load flow buttery smooth! |
-
----
-
-## 📦 How to Install (Unpacked Developer Mode)
-
-Since this extension is optimized for your custom Obsidian environment and personal usage, you can load it directly into Google Chrome/Microsoft Edge in just a few seconds:
-
-1. **Open Google Chrome** and navigate to `chrome://extensions/`.
-2. **Enable Developer mode** by toggling the switch in the top-right corner.
-3. Click the **Load unpacked** button in the top-left corner.
-4. Select the folder containing this extension's files (where `manifest.json` is located).
-5. *Boom!* (｡♥‿♥｡) The gorgeous cherry-pink canvas icon `🎨` will appear in your extension toolbar. Open Facebook or YouTube to see the instant pink layout magic!
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-FFD1DC?style=flat-square" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/Version-1.1.0-FFF0F5?style=flat-square&logoColor=D4698B" alt="Version 1.1.0" />
+  <a href="https://github.com/cmduyeen/pinkie-theme"><img src="https://img.shields.io/badge/Ecosystem-Pinkie-D44B8B?style=flat-square" alt="Pinkie Ecosystem" /></a>
+  <a href="https://github.com/cmduyeen"><img src="https://img.shields.io/badge/Author-cmduyeen-FFEFF6?style=flat-square&logoColor=D4698B" alt="Author cmduyeen" /></a>
+  <img src="https://img.shields.io/badge/Manifest-V3-FFD9E8?style=flat-square" alt="Manifest V3" />
+</p>
 
 ---
 
-## ⌨️ Custom CSS Snippet Examples (Stylus Mode)
+### ✨ Features
 
-Inside the **Custom CSS** tab, you can target Facebook or YouTube and add your own quick styling tweaks:
-
-### Facebook Example:
-```css
-/* Change main text size to feel more readable */
-span, div {
-  font-size: 13px !important;
-}
-```
-
-### YouTube Example:
-```css
-/* Custom background tint */
-ytd-app {
-  background-color: #fff0f5 !important;
-}
-```
+- 🌸 **Supported Platforms**: One-click kawaii styling for Facebook, YouTube, TikTok, Reddit, Instagram, Twitter/X, and GitHub.
+- 🎨 **Live Hue Adjustment**: Fine-tune the pink accent tone (from warm peach blossom to vibrant strawberry pink).
+- 🌀 **Corner Rounding Slider**: Customize global border-radius from subtle rounding to ultra-cute curved edges.
+- 📑 **Integrated Custom CSS Editor**: Write and instantly apply custom CSS rules per website (lightweight Stylus alternative).
+- 🌍 **Bilingual Interface**: Seamless switching between Vietnamese (Tiếng Việt) and English.
 
 ---
 
-## 🛠️ Technology Stack
+### 📦 Installation
 
-- **Core**: Vanilla Modern JavaScript (ES6+), HTML5, and GDI+ GDI .NET for rescaled vector graphics.
-- **Styling**: Vanilla CSS3 Custom Variables (CSS Custom Properties).
-- **Storage**: `chrome.storage.local` API for instant state syncing and messaging.
-- **Publisher**: **JustDuyen**
-- **Tagline**: *"For all the cute girls who aren't super tech-savvy and the sweetest, gentlest boys out there~ (´｡• ᵕ •｡`) ♡"*
-
----
-
-Happy browsing in pink! 🌸✨
+1. Clone or download this repository.
+2. Open Chrome (or any Chromium browser) and visit `chrome://extensions/`.
+3. Enable **Developer mode** in the top right corner.
+4. Click **Load unpacked** and select the `pinkie-extension-styler` directory.
+5. Pin the Pinkie extension icon to your browser toolbar and enjoy!
 
 ---
 
-## 🏷️ GitHub Topics & SEO Tags
+### 🌐 The Pinkie Ecosystem
 
-If you're publishing this repository, use these tags to make it easy for others to discover your cute extension:
+| Port / Platform | Repository | Description | Status |
+| :--- | :--- | :--- | :---: |
+| 🌸 **Web Extension Styler** | [**`pinkie-extension-styler`**](https://github.com/cmduyeen/pinkie-extension-styler) | Kawaii web customizer for Facebook, YouTube, Gemini, GitHub... | Active |
+| 🌐 **Chrome Browser Theme** | [**`pinkie-chrome`**](https://github.com/cmduyeen/pinkie-chrome) | Aesthetic pink browser frame, tabs & toolbar theme | Active |
+| 💻 **VS Code Theme** | [**`pinkie-vscode`**](https://github.com/cmduyeen/pinkie-vscode) | Soft pastel pink syntax and editor theme for VS Code | Active |
+| 📁 **VS Code Icons** | [**`pinkie-vscode-icons`**](https://github.com/cmduyeen/pinkie-vscode-icons) | Cute pastel file and folder icons for VS Code | Active |
+| 📓 **Obsidian Theme** | [**`pinkie-obsidian`**](https://github.com/cmduyeen/pinkie-obsidian) | Clean, cozy pastel theme for Obsidian note-taking | Active |
+| 🎨 **Design Tokens** | [**`pinkie-theme`**](https://github.com/cmduyeen/pinkie-theme) | Master design tokens, specifications & palette source | Active |
+| 💻 **Terminal Theme** | [**`pinkie-terminal`**](https://github.com/cmduyeen/pinkie-terminal) | Windows Terminal, Alacritty, WezTerm & Starship | Active |
+| 📖 **SumatraPDF Theme** | [**`pinkie-sumatrapdf`**](https://github.com/cmduyeen/pinkie-sumatrapdf) | Gentle pastel reading theme for SumatraPDF | Active |
 
-### GitHub Repository Topics (Copy-paste):
-`chrome-extension` • `custom-css` • `pink-theme` • `kawaii-theme` • `pastel-aesthetic` • `stylus-alternative` • `facebook-theme` • `youtube-theme` • `github-pink-theme` • `cute-extension` • `aesthetic-css`
+---
 
-### Search Engine Optimization (SEO) Keywords:
-- **Primary Keywords**: Cute Chrome Extension, Kawaii Pink Theme, Pastel Web Customizer, Aesthetic CSS Editor.
-- **Secondary Keywords**: Stylus alternative pink, custom Facebook theme pink, custom YouTube theme pink, pastel pink code editor.
+<p align="center">
+  <sub>Crafted with coding love for cute girls and gentle boys by <a href="https://github.com/cmduyeen">cmduyeen</a> 🌸 ♡</sub>
+</p>
