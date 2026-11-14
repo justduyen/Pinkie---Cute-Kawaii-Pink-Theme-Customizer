@@ -1,4 +1,4 @@
-<!-- SEO Metadata -->
+﻿<!-- SEO Metadata -->
 <meta name="description" content="Pinkie Extension Styler — Aesthetic pink pastel themes, kawaii web customizers & custom CSS editor for Facebook, YouTube, GitHub, TikTok, Reddit, Instagram, Twitter / X.">
 <meta name="keywords" content="pinkie styler, kawaii web theme, cute custom css, pink facebook theme, pink youtube theme, pink github theme, aesthetic browser customizer, stylus alternative cute, chrome extension, cmduyeen">
 <meta name="author" content="cmduyeen">
@@ -29,6 +29,16 @@
 
 ---
 
+<p align="center">
+  <a href="https://github.com/topics/chrome-extension"><img src="https://img.shields.io/badge/topic-chrome--extension-FFEBF3?style=flat-square&logoColor=D44B8B" alt="chrome-extension" /></a>
+  <a href="https://github.com/topics/custom-css"><img src="https://img.shields.io/badge/topic-custom--css-FFEBF3?style=flat-square&logoColor=D44B8B" alt="custom-css" /></a>
+  <a href="https://github.com/topics/kawaii"><img src="https://img.shields.io/badge/topic-kawaii-FFEBF3?style=flat-square&logoColor=D44B8B" alt="kawaii" /></a>
+  <a href="https://github.com/topics/pastel"><img src="https://img.shields.io/badge/topic-pastel-FFEBF3?style=flat-square&logoColor=D44B8B" alt="pastel" /></a>
+  <a href="https://github.com/topics/pink-theme"><img src="https://img.shields.io/badge/topic-pink--theme-FFEBF3?style=flat-square&logoColor=D44B8B" alt="pink-theme" /></a>
+  <a href="https://github.com/topics/userstyles"><img src="https://img.shields.io/badge/topic-userstyles-FFEBF3?style=flat-square&logoColor=D44B8B" alt="userstyles" /></a>
+</p>
+
+---
 ### ✨ Features
 
 - 🌸 **Supported Platforms**: One-click kawaii styling for Facebook, YouTube, TikTok, Reddit, Instagram, Twitter/X, and GitHub.
